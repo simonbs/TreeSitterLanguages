@@ -165,7 +165,7 @@ let package = Package(
         .library(name: "TreeSitterYAMLRunestone", targets: ["TreeSitterYAMLRunestone"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/simonbs/Runestone", branch: "main")
+        .package(url: "https://github.com/simonbs/Runestone", branch: "mac-new")
     ],
     targets: [
         // BEGIN MAPPED GRAMMAR TARGETS
